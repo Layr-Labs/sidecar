@@ -73,7 +73,7 @@ The EigenLayer Sidecar is an open source, permissionless, verified indexer enabl
 - Go 1.23.6+
 - PostgreSQL 16+
 - Docker and Docker Compose
-- Node.js 18+ (for documentation)
+- Node.js 22+ (for documentation)
 
 ### Quick Start
 ```bash
