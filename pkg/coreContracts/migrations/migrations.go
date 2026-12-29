@@ -20,6 +20,7 @@ import (
 	_202603031000_mainnetRewardsCoordinatorAndStrategyManager "github.com/Layr-Labs/sidecar/pkg/coreContracts/migrations/202603031000_mainnetRewardsCoordinatorAndStrategyManager"
 	_202606021954_upgradePreprodHoodiImplContracts "github.com/Layr-Labs/sidecar/pkg/coreContracts/migrations/202606021954_upgradePreprodHoodiImplContracts"
 	_202610291200_mainnetUpgradeAllImplContracts "github.com/Layr-Labs/sidecar/pkg/coreContracts/migrations/202610291200_mainnetUpgradeAllImplContracts"
+	_202612291200_mainnetDisableBurnImplContracts "github.com/Layr-Labs/sidecar/pkg/coreContracts/migrations/202612291200_mainnetDisableBurnImplContracts"
 	"github.com/Layr-Labs/sidecar/pkg/coreContracts/types"
 )
 
@@ -44,5 +45,6 @@ func GetCoreContractMigrations() []types.ICoreContractMigration {
 		&_202603031000_mainnetRewardsCoordinatorAndStrategyManager.ContractMigration{},
 		&_202606021954_upgradePreprodHoodiImplContracts.ContractMigration{},
 		&_202610291200_mainnetUpgradeAllImplContracts.ContractMigration{},
+		&_202612291200_mainnetDisableBurnImplContracts.ContractMigration{},
 	}
 }
