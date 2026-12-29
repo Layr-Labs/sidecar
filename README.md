@@ -10,9 +10,9 @@ Please see our ["Getting Started"](https://sidecar-docs.eigenlayer.xyz/docs/side
 
 # Current versions
 
-* Mainnet: Sidecar ([v4.1.5](https://github.com/Layr-Labs/sidecar/releases/tag/v4.1.5))
-* Testnet: Sidecar ([v4.1.5](https://github.com/Layr-Labs/sidecar/releases/tag/v4.1.5))
-* Preprod: Sidecar ([v4.1.5](https://github.com/Layr-Labs/sidecar/releases/tag/v4.1.5))
+* Mainnet: Sidecar ([v4.1.6](https://github.com/Layr-Labs/sidecar/releases/tag/v4.1.6))
+* Testnet: Sidecar ([v4.1.6](https://github.com/Layr-Labs/sidecar/releases/tag/v4.1.6))
+* Preprod: Sidecar ([v4.1.6](https://github.com/Layr-Labs/sidecar/releases/tag/v4.1.6))
 
 **Helpful Links**
 
